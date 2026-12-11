@@ -57,7 +57,11 @@ ateliers-fstm/
 
 ## Captures d'écran
 
-![Liste des ateliers](Images/liste.png)
+![Liste des ateliers](Images/liste-ateliers.png)
+
+![Formulaire d'inscription](Images/formulaire.png)
+
+![Inscrits à un atelier](Images/inscrits.png)
 
 ## Améliorations possibles
 
