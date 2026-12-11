@@ -1,4 +1,4 @@
-À ajouter :![Liste des ateliers](images/liste.png) : gestion des inscriptions
+# Ateliers FSTM : gestion des inscriptions
 
 Application web qui permet de **s'inscrire à des ateliers** (Git, Docker, sécurité web...)
 et de **consulter ou annuler les inscriptions**.
@@ -57,7 +57,7 @@ ateliers-fstm/
 
 ## Captures d'écran
 
-*(À ajouter : liste des ateliers, formulaire d'inscription, liste des inscrits.)*
+![Liste des ateliers](Images/liste.png)
 
 ## Améliorations possibles
 
